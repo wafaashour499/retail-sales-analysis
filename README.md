@@ -90,6 +90,7 @@ See [`Retail_Sales_Analysis_Report.pdf`](./Retail_Sales_Analysis_Report.pdf) for
 ## 📬 Contact
 
 **Alwafa Mohamed**
+
 Feel free to connect for feedback, freelance work, or collaboration opportunities.
 
 LinkedIn: https://www.linkedin.com/in/alwafa-ashour/
